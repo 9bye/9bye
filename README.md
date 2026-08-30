@@ -1,8 +1,9 @@
-# 👋 Hi, I'm Rauan!
+# 👋 Hi there, I'm Rauan!
 
-**Data Science & Analytics & Engineering | Student ** 🎓
+**Data Science & Analytics & Engineering | Student & Trainee ** 🎓
 
-I specialize in Data Science, Machine Learning, Database Engineering, and Business Intelligence. I enjoy building predictive models, analyzing complex datasets, working with time series forecasting, and designing efficient SQL pipelines.
+I specialize in Data Science, Machine Learning and Database Engineering. I really enjoy building predictive models, analyzing complex datasets, working with time series forecasting, and designing efficient SQL pipelines.
+
 
 ---
 
