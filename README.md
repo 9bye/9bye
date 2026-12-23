@@ -1,60 +1,29 @@
-# 👋 Hi there, I'm Rauan!
+# Hi, I'm Rauan Togyzbai 👋
 
-**Data Science & Analytics & Engineering | Student & Trainee ** 🎓
+**Data Engineering & Applied AI** · Almaty, Kazakhstan · [LinkedIn](https://www.linkedin.com/in/rauan-9bye/) · [Email](mailto:rauant03@gmail.com)
 
-I specialize in Data Science, Machine Learning and Database Engineering. I really enjoy building predictive models, analyzing complex datasets, working with time series forecasting, and designing efficient SQL pipelines.
+I study Data Science at Narxoz University and expect to graduate in 2027. I'm looking for junior roles in data engineering and AI automation.
 
+During my **Data Engineering internship at Bank CenterCredit**, I automated data warehouse exports with Python and reconciled reporting tables against source records. Using Oracle execution plans, partition pruning, and indexed joins, I cut query runtime in testing from **about 60 seconds to 15 seconds**.
 
----
+I'm currently building a validator for Kazakhstani invoices. It checks identifiers, currency, and totals in Python. My next step is to test how reliably a language model can extract those fields from PDFs in Kazakh and Russian.
 
-### 🚀 About Me
+## Selected projects
 
-- 🎓 Graduating **Statistics & Data Science** at University on Bachelor's Degree.
-- 💼 Completed a Data Engineering internship at the **Data Management Center (Bank CenterCredit)**.
-- 🔭 **Primary Focus:** Deep Learning (Computer Vision / PyTorch), Data Analysis, and Database Architecture (PostgreSQL, Oracle SQL).
-- 🛠 **Featured Projects:**
-  - **Image Classification Pipeline:** Deep learning architecture comparison (Custom CNN vs. ResNet18) built with PyTorch.
-  - **E-Commerce Analytics & Dashboard:** Retail performance analysis using DAX measures and interactive visualizations in Power BI.
-  - **Financial Time Series Forecasting:** Stock price and market trend analysis using ARIMA and Random Forest models in R.
+### [AI Requirements Validator](https://github.com/9bye/ai-requirements-validator) · BCC-HUB × MNU FinTech Hackathon
 
----
+The agent checks software requirements for contradictions and links findings to the source text. In one [sample report](https://github.com/9bye/ai-requirements-validator/blob/main/reports/report.md), it flagged a mismatch between an API's stated purpose and its HTTP method. The endpoint was supposed to save a spending limit but used `GET`.
 
-### 🛠 Tech Stack
+### [Olist Marketplace Analytics](https://github.com/9bye/Olist-PowerBI-Project) · Team project
 
-#### **Programming Languages & Databases**
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![R](https://img.shields.io/badge/R-276DC3?style=for-the-badge&logo=r&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
-![Oracle SQL](https://img.shields.io/badge/Oracle_SQL-F80000?style=for-the-badge&logo=oracle&logoColor=white)
+How do delivery delays relate to customer ratings? Our team explored that question in [Power BI](https://github.com/9bye/Olist-PowerBI-Project/blob/master/report/Final_Project.pbix) using a star schema, Power Query, and DAX measures for orders, payments, and reviews.
 
-#### **Data Science & Machine Learning**
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
-![Scikit-Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white)
+### [Amazon Review Sentiment Analysis](https://github.com/9bye/amazon-reviews-sentiment-analysis) · NLP
 
-#### **Business Intelligence & Data Viz**
-![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
-![Tableau](https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&logo=tableau&logoColor=white)
-![Seaborn](https://img.shields.io/badge/Seaborn-3776AB?style=for-the-badge&logo=python&logoColor=white)
+I compared three classifiers on 4,034 held-out reviews. A linear SVM missed 138 positive reviews, down from 275 with Naive Bayes, but produced 39 more false positives. [View the notebook](https://github.com/9bye/amazon-reviews-sentiment-analysis/blob/main/amazon-reviews-sentiment-analysis.ipynb)
 
-#### **Tools & Environment**
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
-![Google Colab](https://img.shields.io/badge/Google_Colab-F9AB00?style=for-the-badge&logo=googlecolab&logoColor=white)
+## Tools I use
 
----
-
-### 📊 GitHub Stats
-
-<p align="left">
-  <img src="https://github-readme-stats.vercel.app/api?username=9bye&show_icons=true&theme=nord" alt="GitHub Stats" width="48%" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=9bye&layout=compact&theme=nord" alt="Top Languages" width="48%" />
-</p>
-
----
-
-### 📫 Connect with Me
-
-- **LinkedIn:** [rauan-togyzbay](https://www.linkedin.com/in/rauan-togyzbay-765b682a2/)
-- **Email:** [rauant03@gmail.com](mailto:rauant03@gmail.com)
+- **Data engineering** · Python, Oracle PL/SQL, PostgreSQL, SQLAlchemy, pandas
+- **AI & automation** · n8n, OpenAI API, PyTorch, scikit-learn
+- **Validation & reporting** · Pydantic, pytest, Power BI, DAX
